@@ -39,6 +39,15 @@
       <p>Each of these is now settled into their new home. Here are their photos with their family, along with a few words from the people who adopted them.</p>
     </div>
     <div class="fam-grid" id="famGrid"><!--GALLERY_CARDS_START-->
+      <div class="fam-card" onclick="openFamily('x4')">
+        <div class="ph" style="position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/rrnlkssk/image/upload/v1786942801/Captura_de_pantalla_2026-08-17_145916.png" alt="malta" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"><span class="view-hint">View album →</span></div>
+        <div class="body">
+          <h3>malta</h3>
+          
+          <p class="who">— Arenas, Australia · home since 06/12/2026</p>
+        </div>
+      </div>
+
       <div class="fam-card" onclick="openFamily('x5')">
         <div class="ph" style="position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/rrnlkssk/image/upload/c_limit,w_1600,q_auto,f_auto/zliabljj2pq5mqzjfthm" alt="rey" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"><span class="view-hint">View album →</span></div>
         <div class="body">
@@ -97,6 +106,19 @@
   /* n8n replaces everything between the START/END markers with the real
      JSON.stringify() object built from the "Families" tab of the Sheet. */
   const familyProfiles = /*__FAMILY_PROFILES_START__*/{
+  "x4": {
+    "name": "malta",
+    "family": "Arenas",
+    "city": "Australia",
+    "since": "06/12/2026",
+    "media": [
+      {
+        "type": "image",
+        "url": "https://res.cloudinary.com/rrnlkssk/image/upload/v1786942801/Captura_de_pantalla_2026-08-17_145916.png"
+      }
+    ],
+    "updates": []
+  },
   "x5": {
     "name": "rey",
     "family": "Salas",

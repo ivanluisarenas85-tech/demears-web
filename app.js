@@ -29,6 +29,11 @@ function buildGallery(mainPhotoEl, thumbsEl, item, altText){
         mainPhotoEl.onclick = null;
       } else if(m.type === 'video'){
         mainPhotoEl.innerHTML = '<video src="' + m.url + '" controls style="width:100%;height:100%;object-fit:contain;border-radius:6px;"></video>';
+        // m.url is a compressed copy made by Cloudinary; if it can't be made (very large videos), play the original
+        var vid = mainPhotoEl.querySelector('video');
+        if(vid && m.orig && m.orig !== m.url){
+          vid.addEventListener('error', function(){ if(vid.getAttribute('src') !== m.orig) vid.src = m.orig; }, { once: true });
+        }
         mainPhotoEl.style.cursor = 'default';
         mainPhotoEl.onclick = null;
       } else {

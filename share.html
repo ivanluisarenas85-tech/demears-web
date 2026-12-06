@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Share your Demears puppy 🐾</title>
+<!-- Link preview (WhatsApp, Telegram, Messenger, email): logo + title + text -->
+<meta name="description" content="Send photos, videos and news of your puppy to Demears Dachshunds.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Demears Dachshunds">
+<meta property="og:title" content="Share your Demears puppy 🐾">
+<meta property="og:description" content="Send photos, videos and news of your puppy. Demears reviews everything before it appears on the website.">
+<meta property="og:image" content="https://ivanluisarenas85-tech.github.io/demears-web/share-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#F7F2E7;color:#2E2620;font-family:Georgia,serif;text-align:center;padding:16px;box-sizing:border-box}
+  img{width:240px;max-width:70vw}
+  a{color:#8A6D25}
+</style>
+</head>
+<body>
+<div>
+  <img src="logo.png" alt="Demears Dachshunds">
+  <p>Opening the form…</p>
+  <p><a id="go" href="#">Tap here if it doesn't open</a></p>
+</div>
+<script>
+  // This page only exists so the link shows the Demears logo when shared.
+  // It forwards the family code to the real form (n8n).
+  var code = new URLSearchParams(location.search).get('code') || '';
+  var url = 'https://n8n.66-226-158-209.sslip.io/form/demears-familias?code=' + encodeURIComponent(code);
+  document.getElementById('go').href = url;
+  location.replace(url);
+</script>
+</body>
+</html>

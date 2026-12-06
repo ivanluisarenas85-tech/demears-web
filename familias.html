@@ -39,8 +39,14 @@
       <p>Each of these is now settled into their new home. Here are their photos with their family, along with a few words from the people who adopted them.</p>
     </div>
     <div class="fam-grid" id="famGrid"><!--GALLERY_CARDS_START-->
-      <div class="empty-note">
-        <p>Our puppies are just starting their journeys home. Family stories will appear here soon.</p>
+      <div class="fam-card" onclick="openFamily('x5')">
+        <div class="ph" style="position:relative;overflow:hidden;"><img src="https://res.cloudinary.com/rrnlkssk/image/upload/v1786952099/Captura_de_pantalla_2026-08-17_131141-4x3.png" alt="rey" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;"><span class="view-hint">View album →</span></div>
+        <div class="body">
+          <h3>rey</h3>
+          <p class="quote-mark">"</p>
+          <p class="quote">Went to the vet, all good</p>
+          <p class="who">— Salas, Brisbane · home since 06/12/2026</p>
+        </div>
       </div>
     <!--GALLERY_CARDS_END--></div>
   </div>
@@ -90,7 +96,34 @@
 <script>
   /* n8n replaces everything between the START/END markers with the real
      JSON.stringify() object built from the "Families" tab of the Sheet. */
-  const familyProfiles = /*__FAMILY_PROFILES_START__*/{}/*__FAMILY_PROFILES_END__*/;
+  const familyProfiles = /*__FAMILY_PROFILES_START__*/{
+  "x5": {
+    "name": "rey",
+    "family": "Salas",
+    "city": "Brisbane",
+    "since": "06/12/2026",
+    "media": [
+      {
+        "type": "image",
+        "url": "https://res.cloudinary.com/rrnlkssk/image/upload/v1786952099/Captura_de_pantalla_2026-08-17_131141-4x3.png"
+      },
+      {
+        "type": "image",
+        "url": "https://res.cloudinary.com/rrnlkssk/image/upload/v1786952098/Captura_de_pantalla_2026-08-17_131141-1x1.png"
+      }
+    ],
+    "updates": [
+      {
+        "date": "2026-08-14",
+        "text": "Went to the vet, all good"
+      },
+      {
+        "date": "2026-08-07",
+        "text": "Eating on his own now"
+      }
+    ]
+  }
+}/*__FAMILY_PROFILES_END__*/;
 
   function openFamily(id){
     const f = familyProfiles[id];
